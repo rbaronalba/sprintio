@@ -4,7 +4,7 @@ A self-hosted Trello-style project management tool: workspaces, boards, lists an
 
 ## Stack
 
-- **apps/web** — Angular 18 frontend
+- **apps/web** — Angular 22 frontend
 - **apps/api** — NestJS backend, Prisma + PostgreSQL, Redis (realtime/pubsub)
 - **Caddy** — reverse proxy + automatic HTTPS in production
 - Everything runs via `docker-compose.yml`
@@ -26,6 +26,8 @@ A self-hosted Trello-style project management tool: workspaces, boards, lists an
 | ![Board with lists and cards](docs/screenshots/board.jpg) | ![Card detail with checklist](docs/screenshots/card-detail.jpg) |
 
 ## Local development
+
+Copy `.env.example` to `.env` and set `POSTGRES_PASSWORD` and `JWT_SECRET` first.
 
 ```sh
 pnpm install
